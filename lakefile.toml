@@ -1,0 +1,17 @@
+name = "residually_finite_covers"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Covers"
+
+[[lean_lib]]
+name = "Solution"

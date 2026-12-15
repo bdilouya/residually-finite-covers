@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CoverSize.through_first",
+    "CoverSize.successor_example",
+    "CoverSize.from_rectangles",
+    "CoverSize.minimum_under_CH",
+    "CoverSize.through_MA",
+    "CoverSize.above_second"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

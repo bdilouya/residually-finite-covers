@@ -1,0 +1,20 @@
+Residually finite covers
+
+This project adapts Lean code from Left to Solve.
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Carson Richardson (@thatoneguy006) contributed the statement mo-40991.
+https://github.com/lefttosolve2/open-math-agents/pull/109981
+Covers/FiniteTests.lean retains the predicates for residual finiteness
+and amenability. Challenge.lean and Solution.lean adapt the predicates.
+
+@bdilouya contributed the earlier Lean proof of existence.
+https://github.com/lefttosolve2/open-math-agents/pull/295588
+Covers/Counters.lean adapts the obstruction to a generated subgroup
+and adds cardinality bounds. The accompanying files develop the
+small-group constructions, the rectangle obstruction and the implications
+under additional set-theoretic hypotheses.
+
+The adapted Lean files and this project use the Apache License, Version 2.0.
+See LICENSE and formalization.yaml for the terms and attribution.
